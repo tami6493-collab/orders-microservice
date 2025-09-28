@@ -1,0 +1,45 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# Publish output
+*.Publish.xml
+*.pubxml
+*.publishproj
+
+# Temporary files
+*.tmp
+*.cache
+*.bak
